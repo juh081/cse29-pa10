@@ -7,10 +7,10 @@
 * dot
 1. one
 ---
-'malloc();'
+`malloc();`
 ---
-'''
+```
 malloc();
 free();
 malloc();
-'''
+```
